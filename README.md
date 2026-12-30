@@ -47,3 +47,7 @@ That covers the happy path. Here is the production checklist. These details appl
 **Creator Call Cost Receipts: AI calls & cost**
 - **Creator Call Cost Receipts:** The AI layer is OpenAI-compatible. Keep your existing OpenAI client and just set `base_url="https://api.infrai.cc/v1"`. `model:"auto"` routes to the cheapest live vendor. Pin `"deepseek-chat"` or `"gpt-4o-mini"` when you need a specific model.
 - **Creator Call Cost Receipts:** Every response includes cost and vendor data in the extra `infrai` field plus `X-Infrai-*` headers. Pick the cheapest model that gets the job done and monitor `GET /v1/account/usage`.
+
+## Further reading
+
+- [Spoken Logistics Reports: Validate Voice Choice Before the Speech Call](docs/spoken-logistics-reports-validate-voice-choice-be-6pcs1s.md)
